@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Mountains+of+Christmas:wght@400;700&family=Staatliches&family=Truculenta:opsz,wght@12..72,100..900&display=swap');
 
 /* 讓跳轉帶有滑順的滾動動畫，而不是瞬間閃過去 */
 html {
@@ -7,7 +7,7 @@ html {
 
 /*整頁變數*/
 :root{
-    --swiper-theme-color:rgba(87, 117, 144, 1);
+    --swiper-theme-color:#E60012;
 }
 
 body{
@@ -15,23 +15,23 @@ body{
     margin: 0;
     font-size: 1.3rem;
     line-height: 2rem;
-    color:rgba(87, 117, 144, 1);
-    font-family: "Roboto", sans-serif;
+    color:#E60012;
+    font-family: "Truculenta", "Chiron GoRound TC",cursive;
 }
 
 ::selection{
-    background: rgba(87, 117, 144, 1);
+    background: #E60012;
     color: rgba(255, 255, 255, 1);
 }
 
 a{
     text-decoration: none;
-    color: rgba(87, 117, 144, 1);
+    color: #E60012;
     display: inline-block;
 }
 
 a:hover{
-    color: rgba(87, 117, 144, 1);
+    color: #E60012;
 }
 
 /*header*/
@@ -48,8 +48,8 @@ header{
 }
 
 .logo img{
-    width: 8%;
-    padding:10px;
+    width: 4%;
+    padding:7px 0 0 0;
 }
 
 /*nav*/
@@ -61,20 +61,20 @@ nav{
     top:0;
     z-index: 1000000;
 
-    background: rgba(252, 243, 0, 1);
+    background: #C6FF00;
     display: flex;
     justify-content:center;
 }
 
 nav a{
     flex:0 0 10%;
-    padding: 15px;
+    padding: 10px;
     font-weight: bold;
 }
 
 nav a:hover{
     color: rgba(255, 255, 255, 1);
-    text-shadow: 0px 0px 10px rgba(87, 117, 144, 1);
+    text-shadow: 0px 0px 10px #E60012;
 }
 
 /*hero*/
@@ -99,7 +99,7 @@ nav a:hover{
 
     font-size: 150px;
     color: rgba(255, 255, 255, 1);
-    text-shadow: 0px 0px 20px rgba(87, 117, 144, 1);
+    text-shadow: 0px 0px 20px#C6FF00;
 }
 
 .swiper {
@@ -131,7 +131,7 @@ object-fit: cover;
 
     font-size: 150px;
     color: rgba(255, 255, 255, 1);
-    text-shadow: 0px 0px 20px rgba(87, 117, 144, 1);
+    text-shadow: 0px 0px 20px #C6FF00;
 }
 
 /*點點大小*/
@@ -152,7 +152,7 @@ margin-top: 30px;
 
 section h1{
 flex:0 0 100%;
-color:rgba(87, 117, 144, 1);
+color:#E60012;
 text-align: center;
 }
 
@@ -163,7 +163,7 @@ article{
     min-height: 450px;/*最小高度，要跟content同步*/
     /*overflow: hidden;*/
 
-    border:solid 2px rgba(87, 117, 144, 1);
+    border:solid 2px #E60012;
     border-radius: 20px 0 0 20px;
 }
 
@@ -187,7 +187,7 @@ article{
 	flex:1;/*圖文比例*/
 	padding: 3%;
 	box-sizing:border-box;
-	color:rgba(87, 117, 144, 1);
+	color:#E60012;
 	text-align:left;
     line-height: 2rem;
 }
@@ -212,20 +212,20 @@ aside .list{
     justify-content: center;
     align-items: center;
 
-    border-top:solid 2px rgba(87, 117, 144, 1);
-    border-right:solid 2px rgba(87, 117, 144, 1);
-    border-bottom:solid 2px rgba(87, 117, 144, 1);
+    border-top:solid 2px #E60012;
+    border-right:solid 2px #E60012;
+    border-bottom:solid 2px #E60012;
     border-radius: 0 20px 20px 0;
 }
 
 .list:hover{
-	background:rgba(87, 117, 144, 1);
+	background: #E60012;
 	color:rgba(255, 255, 255, 1);
 	cursor:pointer;
 }
 
 .ch_bg{
-	background:rgba(87, 117, 144, 1);
+	background:#E60012;
 	color:rgba(255, 255, 255, 1);
 }
 
@@ -243,12 +243,12 @@ aside .list{
     border-radius: 50%;
     text-align: center;
     line-height:50px;
-    background:rgba(87, 117, 144, 1);
+    background:#E60012;
     color:rgba(255, 255, 255, 1);
 }
 .totopbt a:hover{
-    background:rgba(252, 243, 0, 1);
-    color:rgba(87, 117, 144, 1);
+    background:#C6FF00;
+    color:#E60012;
 }
 
 /*footer*/
@@ -309,10 +309,10 @@ aside{
 }
 
 aside .list{
-    border-top:solid 2px rgba(87, 117, 144, 1);/*上*/
-    border-right:solid 2px rgba(87, 117, 144, 1);/*右*/
-    border-bottom:solid 0px rgba(87, 117, 144, 1);/*下*/
-    border-left:solid 2px rgba(87, 117, 144, 1);/*左*/
+    border-top:solid 2px #E60012;/*上*/
+    border-right:solid 2px #E60012;/*右*/
+    border-bottom:solid 0px #E60012;/*下*/
+    border-left:solid 2px #E60012;/*左*/
     border-radius: 10px 10px 0 0;
 }
 
@@ -367,7 +367,7 @@ nav{
 }
 
 nav a{
-    border-top:solid 1px rgba(87, 117, 144, 1);
+    border-top:solid 1px #E60012;
 }
 
 
